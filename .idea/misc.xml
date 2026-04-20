@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/saga-choreography-main/saga-choreography-main/booking-service/pom.xml" />
+        <option value="$PROJECT_DIR$/spring-boot-security-3.0-main/spring-boot-security-3.0-main/pom.xml" />
+        <option value="$PROJECT_DIR$/spring-boot3-jwt-main/pom.xml" />
+        <option value="$PROJECT_DIR$/spring-data-redis-cache-main/pom.xml" />
+        <option value="$PROJECT_DIR$/cqrs-design-pattern-main/product-query-service/pom.xml" />
+        <option value="$PROJECT_DIR$/cqrs-design-pattern-main/product-command-service/pom.xml" />
+        <option value="$PROJECT_DIR$/aggregator-design-pattern-main/payment-service/pom.xml" />
+        <option value="$PROJECT_DIR$/aggregator-design-pattern-main/shipping-service/pom.xml" />
+        <option value="$PROJECT_DIR$/aggregator-design-pattern-main/order-service/pom.xml" />
+        <option value="$PROJECT_DIR$/aggregator-design-pattern-main/ots-aggregator/pom.xml" />
+        <option value="$PROJECT_DIR$/saga-choreography-main/saga-choreography-main/payment-service/pom.xml" />
+        <option value="$PROJECT_DIR$/saga-choreography-main/saga-choreography-main/seat-inventory-service/pom.xml" />
+        <option value="$PROJECT_DIR$/saga-choreography-main/saga-choreography-main/movie-booking-commons/pom.xml" />
+        <option value="$PROJECT_DIR$/spring-exception-handling-master/pom.xml" />
+        <option value="$PROJECT_DIR$/jwt-apigateway-security-main/jwt-apigateway-security-main/identity-service/pom.xml" />
+        <option value="$PROJECT_DIR$/jwt-apigateway-security-main/jwt-apigateway-security-main/restaurant-service/pom.xml" />
+        <option value="$PROJECT_DIR$/jwt-apigateway-security-main/jwt-apigateway-security-main/swiggy-app/pom.xml" />
+        <option value="$PROJECT_DIR$/jwt-apigateway-security-main/jwt-apigateway-security-main/swiggy-gateway/pom.xml" />
+        <option value="$PROJECT_DIR$/jwt-apigateway-security-main/jwt-apigateway-security-main/swiggy-service-registry/pom.xml" />
+        <option value="$PROJECT_DIR$/sqs-poll-demo/pom.xml" />
+        <option value="$PROJECT_DIR$/spring-architect-skeleton/pom.xml" />
+        <option value="$PROJECT_DIR$/../jwt-refresh-token-main/jwt-refresh-token-main/pom.xml" />
+        <option value="$PROJECT_DIR$/../kafka-integration-test-main/kafka-integration-test-main/kafka-producer-example/pom.xml" />
+        <option value="$PROJECT_DIR$/../kafka-integration-test-main/kafka-integration-test-main/kafka-consumer-example/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_21" default="true" project-jdk-name="jdk-21" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>

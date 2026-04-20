@@ -1,0 +1,55 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1
+    driverClassName: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        jdbc:
+          batch_size: 500
+        order_inserts: true
+
+resilience4j:
+  circuitbreaker:
+    instances:
+      serviceB:
+        slidingWindowSize: 20
+        failureRateThreshold: 50
+        waitDurationInOpenState: 10s
+  timelimiter:
+    instances:
+      serviceB:
+        timeoutDuration: 2s
+  bulkhead:
+    instances:
+      serviceB:
+        maxConcurrentCalls: 20
+
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      enable-auto-commit: false
+      max-poll-records: 1
+    listener:
+      ack-mode: manual
+
+redisson:
+  # Example single server (replace with real config)
+  singleServerConfig:
+    address: "redis://127.0.0.1:6379"
+
+aws:
+  s3:
+    bucket: my-bucket
+    region: us-east-1
+
+logging:
+  level:
+    root: INFO

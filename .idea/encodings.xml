@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/aggregator-design-pattern-main/order-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/aggregator-design-pattern-main/ots-aggregator/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/aggregator-design-pattern-main/payment-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/aggregator-design-pattern-main/shipping-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/cqrs-design-pattern-main/product-command-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/cqrs-design-pattern-main/product-query-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/jwt-apigateway-security-main/jwt-apigateway-security-main/identity-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/jwt-apigateway-security-main/jwt-apigateway-security-main/restaurant-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/jwt-apigateway-security-main/jwt-apigateway-security-main/swiggy-app/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/jwt-apigateway-security-main/jwt-apigateway-security-main/swiggy-gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/jwt-apigateway-security-main/jwt-apigateway-security-main/swiggy-service-registry/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/saga-choreography-main/saga-choreography-main/booking-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/saga-choreography-main/saga-choreography-main/movie-booking-commons/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/saga-choreography-main/saga-choreography-main/movie-booking-commons/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/saga-choreography-main/saga-choreography-main/payment-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/saga-choreography-main/saga-choreography-main/seat-inventory-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/spring-boot-security-3.0-main/spring-boot-security-3.0-main/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/spring-boot3-jwt-main/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/spring-data-redis-cache-main/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/spring-exception-handling-master/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../jwt-refresh-token-main/jwt-refresh-token-main/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../kafka-integration-test-main/kafka-integration-test-main/kafka-consumer-example/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../kafka-integration-test-main/kafka-integration-test-main/kafka-producer-example/src/main/java" charset="UTF-8" />
+  </component>
+</project>

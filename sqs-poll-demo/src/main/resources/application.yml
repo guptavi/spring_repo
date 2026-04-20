@@ -1,0 +1,11 @@
+aws:
+  region: us-east-1
+  endpoint: http://localhost:4566   # LocalStack endpoint
+
+sqs:
+  queueUrl: http://localhost:4566/000000000000/demo-queue
+  dlqUrl: http://localhost:4566/000000000000/demo-dlq
+
+logging:
+  level:
+    root: INFO

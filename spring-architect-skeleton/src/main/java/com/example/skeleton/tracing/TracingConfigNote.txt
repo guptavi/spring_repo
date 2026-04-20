@@ -1,0 +1,3 @@
+# Tracing:
+# This project includes a placeholder to integrate OpenTelemetry or Zipkin.
+# Add the desired OpenTelemetry starter and configure exporter endpoint in application.yml.
